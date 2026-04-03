@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+beautifulsoup4
+requests
+langchain
+python-dotenv
+langchain_openai
+crawl4ai
+dateparser
+streamlit
+playwright
